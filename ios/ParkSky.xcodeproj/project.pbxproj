@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		1E43C1EA360C7870245D194B /* LegacyFavoritesMigration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C884E8109FD460E374A431 /* LegacyFavoritesMigration.swift */; };
+		200D04CDA661CEEC0CDB91C2 /* ParksViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53CF090B043E05C1C3C918B4 /* ParksViewModelTests.swift */; };
 		23E612DA5E49D2DC816591D5 /* UserSettingsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8721E2B67F3483E96D7C3629 /* UserSettingsService.swift */; };
 		2D0F6F7B2BEF563B27EC2FB2 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61423917A0B954EC1D0B2550 /* AppModel.swift */; };
 		31372E1700655D07787D6B78 /* FavoriteHeartIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C2808DDDC857BF0B29C9DC /* FavoriteHeartIcon.swift */; };
@@ -34,6 +35,7 @@
 		8F40CEBE6D6FE36BD7179EFB /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B5E2D85D44518510761B86C /* Haptics.swift */; };
 		955211C017D9B8D7AA30834B /* ParkDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3BFDFEBC97B1974AB37691F /* ParkDetailView.swift */; };
 		965813828BF1C9CF617964D7 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00734609AA5E98C294AC74D8 /* OnboardingView.swift */; };
+		97F361499F170A2021A56327 /* ParksViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30939037F3E4D86CB6E39F91 /* ParksViewModel.swift */; };
 		9BBB8A18C644B2A214F84947 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6086EFEC76660CC6FEA3A11 /* PaywallView.swift */; };
 		A12F3A7B7ED2E54DD5C12355 /* WeekendScoreRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 480EC10C1AB4B81A5DCAEE1E /* WeekendScoreRow.swift */; };
 		A147FCA5B289C42DA649BD0F /* WeekendScoresCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8003019B5A6C4340A453B3 /* WeekendScoresCache.swift */; };
@@ -102,6 +104,7 @@
 		2811C4DE99CAF02CC16588FF /* ParkSky.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ParkSky.entitlements; sourceTree = "<group>"; };
 		28CFD2B8FD4E24882B01D5E1 /* ParkRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkRowView.swift; sourceTree = "<group>"; };
 		2AF9093DFE5CB042A1165100 /* NextTripWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextTripWidget.swift; sourceTree = "<group>"; };
+		30939037F3E4D86CB6E39F91 /* ParksViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParksViewModel.swift; sourceTree = "<group>"; };
 		3C41E6FB45175F1424ABD5E0 /* ParkSkyWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkSkyWidgetBundle.swift; sourceTree = "<group>"; };
 		431614C5D1E884A531F99FC6 /* WidgetRefreshCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetRefreshCoordinator.swift; sourceTree = "<group>"; };
 		4360F9F0A58A332B2FD23DD0 /* ParkSkyAccessibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkSkyAccessibility.swift; sourceTree = "<group>"; };
@@ -109,6 +112,7 @@
 		4B5E2D85D44518510761B86C /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
 		4C87D523C8F1D50FE9DDED84 /* FavoriteParkRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteParkRecord.swift; sourceTree = "<group>"; };
 		52EC458B86FE0D426D2F24FD /* SubscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionService.swift; sourceTree = "<group>"; };
+		53CF090B043E05C1C3C918B4 /* ParksViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParksViewModelTests.swift; sourceTree = "<group>"; };
 		61423917A0B954EC1D0B2550 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		6480831BE5FB125DC9046BCD /* ParkSkyRevealModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkSkyRevealModifiers.swift; sourceTree = "<group>"; };
 		684338DA3AEF77D06D2D89C6 /* ParkSkyCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ParkSkyCore; path = ../ParkSkyCore; sourceTree = SOURCE_ROOT; };
@@ -217,6 +221,7 @@
 			children = (
 				110EF05782B84B26A4F3CACA /* ParkSkyAccessibilityTests.swift */,
 				EF15138B5205E22C8A794016 /* ParkSkyAppScoringTests.swift */,
+				53CF090B043E05C1C3C918B4 /* ParksViewModelTests.swift */,
 			);
 			path = ParkSkyTests;
 			sourceTree = "<group>";
@@ -301,6 +306,7 @@
 			isa = PBXGroup;
 			children = (
 				CCA0F0C327F3064C5F24C2CF /* ParksView.swift */,
+				30939037F3E4D86CB6E39F91 /* ParksViewModel.swift */,
 			);
 			path = Parks;
 			sourceTree = "<group>";
@@ -554,6 +560,7 @@
 				5B49EA78055B5F6FB53652F1 /* ParkSkyThumbZone.swift in Sources */,
 				706AD5BFFE771844D09A124C /* ParkZoomTransition.swift in Sources */,
 				56A5B7E4C96D6FADB10A26D0 /* ParksView.swift in Sources */,
+				97F361499F170A2021A56327 /* ParksViewModel.swift in Sources */,
 				9BBB8A18C644B2A214F84947 /* PaywallView.swift in Sources */,
 				4CEFB9797F3BD68D3BC13B17 /* RootView.swift in Sources */,
 				FC20B3AFBC2F48BC3FDA68E6 /* ScoreDayPill.swift in Sources */,
@@ -580,6 +587,7 @@
 			files = (
 				AF0C5B72DEC6CF0E911807A1 /* ParkSkyAccessibilityTests.swift in Sources */,
 				F89050425FC16BC313723EB8 /* ParkSkyAppScoringTests.swift in Sources */,
+				200D04CDA661CEEC0CDB91C2 /* ParksViewModelTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
