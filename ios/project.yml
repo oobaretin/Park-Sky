@@ -1,0 +1,78 @@
+name: ParkSky
+options:
+  bundleIdPrefix: com.parksky
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  SWIFT_VERSION: "5.9"
+  DEVELOPMENT_TEAM: ""
+  CODE_SIGN_IDENTITY[sdk=iphonesimulator*]: "-"
+  CODE_SIGNING_REQUIRED[sdk=iphonesimulator*]: "NO"
+packages:
+  ParkSkyCore:
+    path: ../ParkSkyCore
+targets:
+  ParkSky:
+    type: application
+    platform: iOS
+    sources:
+      - path: ParkSky
+        excludes:
+          - Secrets.plist
+          - Secrets.plist.example
+      - path: ParkSky/Secrets.plist
+        buildPhase: resources
+        optional: true
+      - path: Configuration
+        buildPhase: none
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.parksky.app
+      INFOPLIST_FILE: ParkSky/Info.plist
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      CODE_SIGN_ENTITLEMENTS: ParkSky/ParkSky.entitlements
+      CODE_SIGN_STYLE: Automatic
+      CODE_SIGN_IDENTITY: ""
+      "CODE_SIGN_IDENTITY[sdk=iphonesimulator*]": "-"
+      "CODE_SIGNING_REQUIRED[sdk=iphonesimulator*]": "NO"
+      "CODE_SIGN_IDENTITY[sdk=iphoneos*]": "Apple Development"
+    dependencies:
+      - package: ParkSkyCore
+        product: ParkSkyCore
+      - target: ParkSkyWidget
+        embed: true
+    scheme:
+      testTargets:
+        - ParkSkyTests
+      storeKitConfiguration: Configuration/ParkSky.storekit
+  ParkSkyTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - ParkSkyTests
+    dependencies:
+      - target: ParkSky
+      - package: ParkSkyCore
+        product: ParkSkyCore
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.parksky.app.tests
+      GENERATE_INFOPLIST_FILE: YES
+  ParkSkyWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ParkSkyWidget
+        excludes:
+          - README.md
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.parksky.app.widget
+      INFOPLIST_FILE: ParkSkyWidget/Info.plist
+      CODE_SIGN_ENTITLEMENTS: ParkSkyWidget/ParkSkyWidget.entitlements
+      CODE_SIGN_STYLE: Automatic
+      "CODE_SIGN_IDENTITY[sdk=iphonesimulator*]": "-"
+      "CODE_SIGNING_REQUIRED[sdk=iphonesimulator*]": "NO"
+      "CODE_SIGN_IDENTITY[sdk=iphoneos*]": "Apple Development"
+      SKIP_INSTALL: YES
+    dependencies:
+      - package: ParkSkyCore
+        product: ParkSkyCore

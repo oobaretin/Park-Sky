@@ -1,0 +1,83 @@
+{
+  "identifier" : "F2A8B1C0-3D4E-5F60-7182-93A4B5C6D7E8",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6440000001",
+    "_developerTeamID" : "XXXXXXXXXX",
+    "_lastSynchronizedDate" : 768614400
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21482001",
+      "localizations" : [
+        {
+          "description" : "Unlimited parks, custom date compare, widgets",
+          "displayName" : "Park Sky Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "name" : "Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6440000002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited favorites and Pro features",
+              "displayName" : "Park Sky Pro Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "parksky.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Pro Monthly",
+          "subscriptionGroupID" : "21482001",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "29.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6440000003",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Best value for frequent visitors",
+              "displayName" : "Park Sky Pro Yearly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "parksky.pro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Pro Yearly",
+          "subscriptionGroupID" : "21482001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

@@ -1,0 +1,912 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1E43C1EA360C7870245D194B /* LegacyFavoritesMigration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C884E8109FD460E374A431 /* LegacyFavoritesMigration.swift */; };
+		23E612DA5E49D2DC816591D5 /* UserSettingsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8721E2B67F3483E96D7C3629 /* UserSettingsService.swift */; };
+		2D0F6F7B2BEF563B27EC2FB2 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61423917A0B954EC1D0B2550 /* AppModel.swift */; };
+		31372E1700655D07787D6B78 /* FavoriteHeartIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C2808DDDC857BF0B29C9DC /* FavoriteHeartIcon.swift */; };
+		36AE357EF0575B5E716927D1 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78E9B3579D380F0488642B0 /* Theme.swift */; };
+		37BE0A3019FF07C2E1D5BD18 /* WeekendCompareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 098F9107A1F08F4586D1F0EC /* WeekendCompareView.swift */; };
+		453404FA9A79F5026D4EF854 /* ParkSkyLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EAB7A35F8ABB25D19DD2AF6 /* ParkSkyLogoView.swift */; };
+		4953FB86A9F44F18C89329BC /* WeekendViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05E9F34444574209BBDFD5D6 /* WeekendViewModel.swift */; };
+		4BBE3705984296A1796A5503 /* ParkSkyWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6BB0FF02F6DD6576A58D17F1 /* ParkSkyWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4CEFB9797F3BD68D3BC13B17 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E8C2F279F768EF4DC5484D /* RootView.swift */; };
+		56A5B7E4C96D6FADB10A26D0 /* ParksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA0F0C327F3064C5F24C2CF /* ParksView.swift */; };
+		59B4943ECE9D1DB985DAC669 /* WeekendHeroCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE21883165DBDA4998E4CCA8 /* WeekendHeroCard.swift */; };
+		5B49EA78055B5F6FB53652F1 /* ParkSkyThumbZone.swift in Sources */ = {isa = PBXBuildFile; fileRef = CECCBD3AB7B282CC75F1992E /* ParkSkyThumbZone.swift */; };
+		5CC5F922F2F01D094F86CEAC /* FavoritesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7165942CFF1D47444E94B94 /* FavoritesRepository.swift */; };
+		5D70A64AC9D1E52151777AF3 /* SubscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52EC458B86FE0D426D2F24FD /* SubscriptionService.swift */; };
+		706AD5BFFE771844D09A124C /* ParkZoomTransition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 898F0611C0CC17126EF7B7CF /* ParkZoomTransition.swift */; };
+		7C2DBF089C89217220A7A075 /* FavoriteParkRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C87D523C8F1D50FE9DDED84 /* FavoriteParkRecord.swift */; };
+		82A8A3B949917DC5718CFEE7 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2041EC022B787BDF4B7FDEA /* SettingsView.swift */; };
+		83349C82AB9F77B2077CA674 /* UserSettingsRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F075A09493CEEEC538503D8A /* UserSettingsRecord.swift */; };
+		87E655DC804F3334A22DE689 /* Motion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796DDBF2122BB4A096A3AA3E /* Motion.swift */; };
+		880DB26C9ED9E1DE50AF642E /* WidgetRefreshCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 431614C5D1E884A531F99FC6 /* WidgetRefreshCoordinator.swift */; };
+		88C93EFD3D895A12887D38A9 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DE1511148750960E18730DD /* MainTabView.swift */; };
+		8A84804FBC0595A009DCFE02 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 246FF5590B66DE5CF0F989CA /* Assets.xcassets */; };
+		8E86C4248590F5497907C9E9 /* WeekendLoadingPlaceholder.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB548AC58DDFE2A0B78F69D7 /* WeekendLoadingPlaceholder.swift */; };
+		8F40CEBE6D6FE36BD7179EFB /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B5E2D85D44518510761B86C /* Haptics.swift */; };
+		955211C017D9B8D7AA30834B /* ParkDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3BFDFEBC97B1974AB37691F /* ParkDetailView.swift */; };
+		965813828BF1C9CF617964D7 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00734609AA5E98C294AC74D8 /* OnboardingView.swift */; };
+		9BBB8A18C644B2A214F84947 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6086EFEC76660CC6FEA3A11 /* PaywallView.swift */; };
+		A12F3A7B7ED2E54DD5C12355 /* WeekendScoreRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 480EC10C1AB4B81A5DCAEE1E /* WeekendScoreRow.swift */; };
+		A147FCA5B289C42DA649BD0F /* WeekendScoresCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8003019B5A6C4340A453B3 /* WeekendScoresCache.swift */; };
+		A3C2BD13C1FD9F2A22F784DE /* Secrets.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8413B4E32DF9E256F8D40C5D /* Secrets.plist */; };
+		AC334A4D39FC546F9047E493 /* CustomDatesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6EFC0C18E342C658037136F /* CustomDatesSheet.swift */; };
+		AF0C5B72DEC6CF0E911807A1 /* ParkSkyAccessibilityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110EF05782B84B26A4F3CACA /* ParkSkyAccessibilityTests.swift */; };
+		C2E5B76F279AFD9EAB551774 /* ParkSkyCore in Frameworks */ = {isa = PBXBuildFile; productRef = E3C6FD0E515EF85431F7B5C7 /* ParkSkyCore */; };
+		C7864A1B07B6B69E9D7C1C0B /* ParkSkyAccessibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4360F9F0A58A332B2FD23DD0 /* ParkSkyAccessibility.swift */; };
+		C7ED5BBC2685B97519EFCFF5 /* ParkSkyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BC57CC4F61782B367FCA672 /* ParkSkyApp.swift */; };
+		C85F11E2E37AB491814489DC /* ParkSkyRevealModifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6480831BE5FB125DC9046BCD /* ParkSkyRevealModifiers.swift */; };
+		C8BE89DB9C0B2FFC6797951C /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1313D546795606C74E109E8 /* AppContainer.swift */; };
+		CBB8B0A2CE9916898E6CE2FE /* ParkSkyWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C41E6FB45175F1424ABD5E0 /* ParkSkyWidgetBundle.swift */; };
+		D574761E131F083EB6F9FB7E /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 710011CA1671674769153968 /* Secrets.swift */; };
+		DAFB8DEE972E86937752D822 /* ParkRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28CFD2B8FD4E24882B01D5E1 /* ParkRowView.swift */; };
+		DF20D33B4293BF33DF923A1A /* CuratedParkSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CD5D12C73DBDE4978CD7009 /* CuratedParkSearch.swift */; };
+		E6FFC54FDB84DFEAC34B577F /* ParkSkyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 768B54CB0A92D288F293788F /* ParkSkyCore */; };
+		E8FD8503F06F989966EED2DE /* NextTripWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AF9093DFE5CB042A1165100 /* NextTripWidget.swift */; };
+		EDED904ABCBE51B2FA1EF429 /* ForecastDayCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917DC549F87B10DC19831841 /* ForecastDayCard.swift */; };
+		F89050425FC16BC313723EB8 /* ParkSkyAppScoringTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF15138B5205E22C8A794016 /* ParkSkyAppScoringTests.swift */; };
+		F9C7692EB56F5CF2D72BB359 /* ScoreLegendView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D074442C0E2F2187F138F53 /* ScoreLegendView.swift */; };
+		F9F520187FCBD6112F07A298 /* CuratedParks.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9EDC31783945C124C6B6210 /* CuratedParks.swift */; };
+		FAF268FA8A4B5ECB98949CE5 /* ParkSkyCore in Frameworks */ = {isa = PBXBuildFile; productRef = B3149F9C8B4673ED90E9F2C3 /* ParkSkyCore */; };
+		FC20B3AFBC2F48BC3FDA68E6 /* ScoreDayPill.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7ECD29D6B661054D4C3502D /* ScoreDayPill.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5DA58E73CF8FAEA4C2C50E7C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D432747D1162052014FC8881 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F8B0CC701BE3C6C2A707E41B;
+			remoteInfo = ParkSky;
+		};
+		ECEED97ADD2F134FAFF83221 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D432747D1162052014FC8881 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 948965A9189A7DCBC936657F;
+			remoteInfo = ParkSkyWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2628C86DD1EE7C0D109F2215 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4BBE3705984296A1796A5503 /* ParkSkyWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00734609AA5E98C294AC74D8 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		05E9F34444574209BBDFD5D6 /* WeekendViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekendViewModel.swift; sourceTree = "<group>"; };
+		098F9107A1F08F4586D1F0EC /* WeekendCompareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekendCompareView.swift; sourceTree = "<group>"; };
+		0CD5D12C73DBDE4978CD7009 /* CuratedParkSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CuratedParkSearch.swift; sourceTree = "<group>"; };
+		10B1B040DE8AE7024DCE4A1B /* ParkSkyWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ParkSkyWidget.entitlements; sourceTree = "<group>"; };
+		110EF05782B84B26A4F3CACA /* ParkSkyAccessibilityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkSkyAccessibilityTests.swift; sourceTree = "<group>"; };
+		21E8C2F279F768EF4DC5484D /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		246FF5590B66DE5CF0F989CA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2811C4DE99CAF02CC16588FF /* ParkSky.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ParkSky.entitlements; sourceTree = "<group>"; };
+		28CFD2B8FD4E24882B01D5E1 /* ParkRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkRowView.swift; sourceTree = "<group>"; };
+		2AF9093DFE5CB042A1165100 /* NextTripWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextTripWidget.swift; sourceTree = "<group>"; };
+		3C41E6FB45175F1424ABD5E0 /* ParkSkyWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkSkyWidgetBundle.swift; sourceTree = "<group>"; };
+		431614C5D1E884A531F99FC6 /* WidgetRefreshCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetRefreshCoordinator.swift; sourceTree = "<group>"; };
+		4360F9F0A58A332B2FD23DD0 /* ParkSkyAccessibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkSkyAccessibility.swift; sourceTree = "<group>"; };
+		480EC10C1AB4B81A5DCAEE1E /* WeekendScoreRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekendScoreRow.swift; sourceTree = "<group>"; };
+		4B5E2D85D44518510761B86C /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		4C87D523C8F1D50FE9DDED84 /* FavoriteParkRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteParkRecord.swift; sourceTree = "<group>"; };
+		52EC458B86FE0D426D2F24FD /* SubscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionService.swift; sourceTree = "<group>"; };
+		61423917A0B954EC1D0B2550 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		6480831BE5FB125DC9046BCD /* ParkSkyRevealModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkSkyRevealModifiers.swift; sourceTree = "<group>"; };
+		684338DA3AEF77D06D2D89C6 /* ParkSkyCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ParkSkyCore; path = ../ParkSkyCore; sourceTree = SOURCE_ROOT; };
+		6BB0FF02F6DD6576A58D17F1 /* ParkSkyWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ParkSkyWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D074442C0E2F2187F138F53 /* ScoreLegendView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreLegendView.swift; sourceTree = "<group>"; };
+		6EAB7A35F8ABB25D19DD2AF6 /* ParkSkyLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkSkyLogoView.swift; sourceTree = "<group>"; };
+		710011CA1671674769153968 /* Secrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Secrets.swift; sourceTree = "<group>"; };
+		796DDBF2122BB4A096A3AA3E /* Motion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Motion.swift; sourceTree = "<group>"; };
+		7A8003019B5A6C4340A453B3 /* WeekendScoresCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekendScoresCache.swift; sourceTree = "<group>"; };
+		7BC57CC4F61782B367FCA672 /* ParkSkyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkSkyApp.swift; sourceTree = "<group>"; };
+		8413B4E32DF9E256F8D40C5D /* Secrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Secrets.plist; sourceTree = "<group>"; };
+		8721E2B67F3483E96D7C3629 /* UserSettingsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSettingsService.swift; sourceTree = "<group>"; };
+		898F0611C0CC17126EF7B7CF /* ParkZoomTransition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkZoomTransition.swift; sourceTree = "<group>"; };
+		8DE1511148750960E18730DD /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		917DC549F87B10DC19831841 /* ForecastDayCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastDayCard.swift; sourceTree = "<group>"; };
+		99848D2DC5F22D7C0427A3BF /* ParkSky.storekit */ = {isa = PBXFileReference; path = ParkSky.storekit; sourceTree = "<group>"; };
+		A4C884E8109FD460E374A431 /* LegacyFavoritesMigration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyFavoritesMigration.swift; sourceTree = "<group>"; };
+		AC39E8C16F1C6F0CE2E80572 /* ParkSky.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ParkSky.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7165942CFF1D47444E94B94 /* FavoritesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesRepository.swift; sourceTree = "<group>"; };
+		C2041EC022B787BDF4B7FDEA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		C6EFC0C18E342C658037136F /* CustomDatesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomDatesSheet.swift; sourceTree = "<group>"; };
+		C78E9B3579D380F0488642B0 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		CCA0F0C327F3064C5F24C2CF /* ParksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParksView.swift; sourceTree = "<group>"; };
+		CECCBD3AB7B282CC75F1992E /* ParkSkyThumbZone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkSkyThumbZone.swift; sourceTree = "<group>"; };
+		D6086EFEC76660CC6FEA3A11 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		DB548AC58DDFE2A0B78F69D7 /* WeekendLoadingPlaceholder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekendLoadingPlaceholder.swift; sourceTree = "<group>"; };
+		DDE15E892CAC2D8A5D576481 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E3BFDFEBC97B1974AB37691F /* ParkDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkDetailView.swift; sourceTree = "<group>"; };
+		E5C2808DDDC857BF0B29C9DC /* FavoriteHeartIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteHeartIcon.swift; sourceTree = "<group>"; };
+		EF15138B5205E22C8A794016 /* ParkSkyAppScoringTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkSkyAppScoringTests.swift; sourceTree = "<group>"; };
+		F075A09493CEEEC538503D8A /* UserSettingsRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSettingsRecord.swift; sourceTree = "<group>"; };
+		F1313D546795606C74E109E8 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		F143ED013BF4DC5E73F33D8B /* ParkSkyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ParkSkyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F216571F9B179165B7A822D8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F7ECD29D6B661054D4C3502D /* ScoreDayPill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreDayPill.swift; sourceTree = "<group>"; };
+		F9EDC31783945C124C6B6210 /* CuratedParks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CuratedParks.swift; sourceTree = "<group>"; };
+		FE21883165DBDA4998E4CCA8 /* WeekendHeroCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekendHeroCard.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		22A0390E099B1589C33A59B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAF268FA8A4B5ECB98949CE5 /* ParkSkyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCDF141322B4779C251A74B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C2E5B76F279AFD9EAB551774 /* ParkSkyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E8320855375D07E3D4804563 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6FFC54FDB84DFEAC34B577F /* ParkSkyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00FE166DC3B5E2BE85281EBB /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				C2041EC022B787BDF4B7FDEA /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		0EAA61F311CB8608FC24DAB6 /* Shell */ = {
+			isa = PBXGroup;
+			children = (
+				8DE1511148750960E18730DD /* MainTabView.swift */,
+				21E8C2F279F768EF4DC5484D /* RootView.swift */,
+			);
+			path = Shell;
+			sourceTree = "<group>";
+		};
+		1129BC8CD1B53DFA51E91880 /* Paywall */ = {
+			isa = PBXGroup;
+			children = (
+				D6086EFEC76660CC6FEA3A11 /* PaywallView.swift */,
+			);
+			path = Paywall;
+			sourceTree = "<group>";
+		};
+		1888B8694B0A2D283A2AAF38 /* ParkSkyWidget */ = {
+			isa = PBXGroup;
+			children = (
+				F216571F9B179165B7A822D8 /* Info.plist */,
+				2AF9093DFE5CB042A1165100 /* NextTripWidget.swift */,
+				10B1B040DE8AE7024DCE4A1B /* ParkSkyWidget.entitlements */,
+				3C41E6FB45175F1424ABD5E0 /* ParkSkyWidgetBundle.swift */,
+			);
+			path = ParkSkyWidget;
+			sourceTree = "<group>";
+		};
+		2503D40ECCE01D61CB4B8432 /* ParkSkyTests */ = {
+			isa = PBXGroup;
+			children = (
+				110EF05782B84B26A4F3CACA /* ParkSkyAccessibilityTests.swift */,
+				EF15138B5205E22C8A794016 /* ParkSkyAppScoringTests.swift */,
+			);
+			path = ParkSkyTests;
+			sourceTree = "<group>";
+		};
+		296C82F204766D3E91BEA7B1 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F9EDC31783945C124C6B6210 /* CuratedParks.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		40533201F65410DD7922FA58 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				A579B08D80B910E9EA128F75 /* Onboarding */,
+				DC016160AD8A66B63914CE65 /* ParkDetail */,
+				720C36ADBC91DF13A8D51B3A /* Parks */,
+				1129BC8CD1B53DFA51E91880 /* Paywall */,
+				00FE166DC3B5E2BE85281EBB /* Settings */,
+				0EAA61F311CB8608FC24DAB6 /* Shell */,
+				C12DE427B513FC1459EBB8A9 /* Weekend */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		4B55189F0A46E560311DCA91 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F1313D546795606C74E109E8 /* AppContainer.swift */,
+				61423917A0B954EC1D0B2550 /* AppModel.swift */,
+				7BC57CC4F61782B367FCA672 /* ParkSkyApp.swift */,
+				710011CA1671674769153968 /* Secrets.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		53137C02D9B8144D6C0DF1F1 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				684338DA3AEF77D06D2D89C6 /* ParkSkyCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		56F7E31194F587D273D4B548 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4C87D523C8F1D50FE9DDED84 /* FavoriteParkRecord.swift */,
+				F075A09493CEEEC538503D8A /* UserSettingsRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5A07565FBFA5E06732C4CA8B = {
+			isa = PBXGroup;
+			children = (
+				B1F9F77E6EFD95064CE99AE3 /* Configuration */,
+				53137C02D9B8144D6C0DF1F1 /* Packages */,
+				8EEDBFE43C4DDDF2DBA149C1 /* ParkSky */,
+				2503D40ECCE01D61CB4B8432 /* ParkSkyTests */,
+				1888B8694B0A2D283A2AAF38 /* ParkSkyWidget */,
+				7E1EFAA2681C36627A55B933 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5B19B259D1D7054D3AE51998 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0CD5D12C73DBDE4978CD7009 /* CuratedParkSearch.swift */,
+				B7165942CFF1D47444E94B94 /* FavoritesRepository.swift */,
+				A4C884E8109FD460E374A431 /* LegacyFavoritesMigration.swift */,
+				52EC458B86FE0D426D2F24FD /* SubscriptionService.swift */,
+				8721E2B67F3483E96D7C3629 /* UserSettingsService.swift */,
+				7A8003019B5A6C4340A453B3 /* WeekendScoresCache.swift */,
+				431614C5D1E884A531F99FC6 /* WidgetRefreshCoordinator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		720C36ADBC91DF13A8D51B3A /* Parks */ = {
+			isa = PBXGroup;
+			children = (
+				CCA0F0C327F3064C5F24C2CF /* ParksView.swift */,
+			);
+			path = Parks;
+			sourceTree = "<group>";
+		};
+		7E1EFAA2681C36627A55B933 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AC39E8C16F1C6F0CE2E80572 /* ParkSky.app */,
+				F143ED013BF4DC5E73F33D8B /* ParkSkyTests.xctest */,
+				6BB0FF02F6DD6576A58D17F1 /* ParkSkyWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8EEDBFE43C4DDDF2DBA149C1 /* ParkSky */ = {
+			isa = PBXGroup;
+			children = (
+				246FF5590B66DE5CF0F989CA /* Assets.xcassets */,
+				DDE15E892CAC2D8A5D576481 /* Info.plist */,
+				2811C4DE99CAF02CC16588FF /* ParkSky.entitlements */,
+				8413B4E32DF9E256F8D40C5D /* Secrets.plist */,
+				4B55189F0A46E560311DCA91 /* App */,
+				F478AFD38F6ABE847DE59164 /* Components */,
+				296C82F204766D3E91BEA7B1 /* Data */,
+				F0CD025591DA877E82E3D621 /* Design */,
+				40533201F65410DD7922FA58 /* Features */,
+				56F7E31194F587D273D4B548 /* Models */,
+				5B19B259D1D7054D3AE51998 /* Services */,
+			);
+			path = ParkSky;
+			sourceTree = "<group>";
+		};
+		A579B08D80B910E9EA128F75 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				00734609AA5E98C294AC74D8 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		B1F9F77E6EFD95064CE99AE3 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				99848D2DC5F22D7C0427A3BF /* ParkSky.storekit */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		C12DE427B513FC1459EBB8A9 /* Weekend */ = {
+			isa = PBXGroup;
+			children = (
+				C6EFC0C18E342C658037136F /* CustomDatesSheet.swift */,
+				098F9107A1F08F4586D1F0EC /* WeekendCompareView.swift */,
+				480EC10C1AB4B81A5DCAEE1E /* WeekendScoreRow.swift */,
+				05E9F34444574209BBDFD5D6 /* WeekendViewModel.swift */,
+			);
+			path = Weekend;
+			sourceTree = "<group>";
+		};
+		DC016160AD8A66B63914CE65 /* ParkDetail */ = {
+			isa = PBXGroup;
+			children = (
+				E3BFDFEBC97B1974AB37691F /* ParkDetailView.swift */,
+			);
+			path = ParkDetail;
+			sourceTree = "<group>";
+		};
+		F0CD025591DA877E82E3D621 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				4B5E2D85D44518510761B86C /* Haptics.swift */,
+				796DDBF2122BB4A096A3AA3E /* Motion.swift */,
+				4360F9F0A58A332B2FD23DD0 /* ParkSkyAccessibility.swift */,
+				6480831BE5FB125DC9046BCD /* ParkSkyRevealModifiers.swift */,
+				CECCBD3AB7B282CC75F1992E /* ParkSkyThumbZone.swift */,
+				898F0611C0CC17126EF7B7CF /* ParkZoomTransition.swift */,
+				C78E9B3579D380F0488642B0 /* Theme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		F478AFD38F6ABE847DE59164 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				E5C2808DDDC857BF0B29C9DC /* FavoriteHeartIcon.swift */,
+				917DC549F87B10DC19831841 /* ForecastDayCard.swift */,
+				28CFD2B8FD4E24882B01D5E1 /* ParkRowView.swift */,
+				6EAB7A35F8ABB25D19DD2AF6 /* ParkSkyLogoView.swift */,
+				F7ECD29D6B661054D4C3502D /* ScoreDayPill.swift */,
+				6D074442C0E2F2187F138F53 /* ScoreLegendView.swift */,
+				FE21883165DBDA4998E4CCA8 /* WeekendHeroCard.swift */,
+				DB548AC58DDFE2A0B78F69D7 /* WeekendLoadingPlaceholder.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		948965A9189A7DCBC936657F /* ParkSkyWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 97D17E373EC492EE076F4CB8 /* Build configuration list for PBXNativeTarget "ParkSkyWidget" */;
+			buildPhases = (
+				0A6F2EA407C54A5BD915440F /* Sources */,
+				E8320855375D07E3D4804563 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ParkSkyWidget;
+			packageProductDependencies = (
+				768B54CB0A92D288F293788F /* ParkSkyCore */,
+			);
+			productName = ParkSkyWidget;
+			productReference = 6BB0FF02F6DD6576A58D17F1 /* ParkSkyWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		EFBC43CC1D3E0A8EF33694CC /* ParkSkyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D8F9B0B7A435E967DF071EB9 /* Build configuration list for PBXNativeTarget "ParkSkyTests" */;
+			buildPhases = (
+				C3F682EDE15DCB8D8DC5E2C0 /* Sources */,
+				22A0390E099B1589C33A59B3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				386FEDA1B227C77F4DC4226B /* PBXTargetDependency */,
+			);
+			name = ParkSkyTests;
+			packageProductDependencies = (
+				B3149F9C8B4673ED90E9F2C3 /* ParkSkyCore */,
+			);
+			productName = ParkSkyTests;
+			productReference = F143ED013BF4DC5E73F33D8B /* ParkSkyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F8B0CC701BE3C6C2A707E41B /* ParkSky */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 061C2F8E0F0D1B7DD7177288 /* Build configuration list for PBXNativeTarget "ParkSky" */;
+			buildPhases = (
+				4D09E5729D1C3D9CF74DFCF0 /* Sources */,
+				7B8D8E9B39A0B1851A4CA9FB /* Resources */,
+				DCDF141322B4779C251A74B6 /* Frameworks */,
+				2628C86DD1EE7C0D109F2215 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7FBE26133BC574F482C05DCF /* PBXTargetDependency */,
+			);
+			name = ParkSky;
+			packageProductDependencies = (
+				E3C6FD0E515EF85431F7B5C7 /* ParkSkyCore */,
+			);
+			productName = ParkSky;
+			productReference = AC39E8C16F1C6F0CE2E80572 /* ParkSky.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D432747D1162052014FC8881 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					948965A9189A7DCBC936657F = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					EFBC43CC1D3E0A8EF33694CC = {
+						DevelopmentTeam = "";
+					};
+					F8B0CC701BE3C6C2A707E41B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D2BA0E3BC19DF7FF65362EB9 /* Build configuration list for PBXProject "ParkSky" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5A07565FBFA5E06732C4CA8B;
+			packageReferences = (
+				C65290D4D7E0FFB152DD6CF7 /* XCLocalSwiftPackageReference "../ParkSkyCore" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F8B0CC701BE3C6C2A707E41B /* ParkSky */,
+				EFBC43CC1D3E0A8EF33694CC /* ParkSkyTests */,
+				948965A9189A7DCBC936657F /* ParkSkyWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7B8D8E9B39A0B1851A4CA9FB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A84804FBC0595A009DCFE02 /* Assets.xcassets in Resources */,
+				A3C2BD13C1FD9F2A22F784DE /* Secrets.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0A6F2EA407C54A5BD915440F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8FD8503F06F989966EED2DE /* NextTripWidget.swift in Sources */,
+				CBB8B0A2CE9916898E6CE2FE /* ParkSkyWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D09E5729D1C3D9CF74DFCF0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C8BE89DB9C0B2FFC6797951C /* AppContainer.swift in Sources */,
+				2D0F6F7B2BEF563B27EC2FB2 /* AppModel.swift in Sources */,
+				DF20D33B4293BF33DF923A1A /* CuratedParkSearch.swift in Sources */,
+				F9F520187FCBD6112F07A298 /* CuratedParks.swift in Sources */,
+				AC334A4D39FC546F9047E493 /* CustomDatesSheet.swift in Sources */,
+				31372E1700655D07787D6B78 /* FavoriteHeartIcon.swift in Sources */,
+				7C2DBF089C89217220A7A075 /* FavoriteParkRecord.swift in Sources */,
+				5CC5F922F2F01D094F86CEAC /* FavoritesRepository.swift in Sources */,
+				EDED904ABCBE51B2FA1EF429 /* ForecastDayCard.swift in Sources */,
+				8F40CEBE6D6FE36BD7179EFB /* Haptics.swift in Sources */,
+				1E43C1EA360C7870245D194B /* LegacyFavoritesMigration.swift in Sources */,
+				88C93EFD3D895A12887D38A9 /* MainTabView.swift in Sources */,
+				87E655DC804F3334A22DE689 /* Motion.swift in Sources */,
+				965813828BF1C9CF617964D7 /* OnboardingView.swift in Sources */,
+				955211C017D9B8D7AA30834B /* ParkDetailView.swift in Sources */,
+				DAFB8DEE972E86937752D822 /* ParkRowView.swift in Sources */,
+				C7864A1B07B6B69E9D7C1C0B /* ParkSkyAccessibility.swift in Sources */,
+				C7ED5BBC2685B97519EFCFF5 /* ParkSkyApp.swift in Sources */,
+				453404FA9A79F5026D4EF854 /* ParkSkyLogoView.swift in Sources */,
+				C85F11E2E37AB491814489DC /* ParkSkyRevealModifiers.swift in Sources */,
+				5B49EA78055B5F6FB53652F1 /* ParkSkyThumbZone.swift in Sources */,
+				706AD5BFFE771844D09A124C /* ParkZoomTransition.swift in Sources */,
+				56A5B7E4C96D6FADB10A26D0 /* ParksView.swift in Sources */,
+				9BBB8A18C644B2A214F84947 /* PaywallView.swift in Sources */,
+				4CEFB9797F3BD68D3BC13B17 /* RootView.swift in Sources */,
+				FC20B3AFBC2F48BC3FDA68E6 /* ScoreDayPill.swift in Sources */,
+				F9C7692EB56F5CF2D72BB359 /* ScoreLegendView.swift in Sources */,
+				D574761E131F083EB6F9FB7E /* Secrets.swift in Sources */,
+				82A8A3B949917DC5718CFEE7 /* SettingsView.swift in Sources */,
+				5D70A64AC9D1E52151777AF3 /* SubscriptionService.swift in Sources */,
+				36AE357EF0575B5E716927D1 /* Theme.swift in Sources */,
+				83349C82AB9F77B2077CA674 /* UserSettingsRecord.swift in Sources */,
+				23E612DA5E49D2DC816591D5 /* UserSettingsService.swift in Sources */,
+				37BE0A3019FF07C2E1D5BD18 /* WeekendCompareView.swift in Sources */,
+				59B4943ECE9D1DB985DAC669 /* WeekendHeroCard.swift in Sources */,
+				8E86C4248590F5497907C9E9 /* WeekendLoadingPlaceholder.swift in Sources */,
+				A12F3A7B7ED2E54DD5C12355 /* WeekendScoreRow.swift in Sources */,
+				A147FCA5B289C42DA649BD0F /* WeekendScoresCache.swift in Sources */,
+				4953FB86A9F44F18C89329BC /* WeekendViewModel.swift in Sources */,
+				880DB26C9ED9E1DE50AF642E /* WidgetRefreshCoordinator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3F682EDE15DCB8D8DC5E2C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF0C5B72DEC6CF0E911807A1 /* ParkSkyAccessibilityTests.swift in Sources */,
+				F89050425FC16BC313723EB8 /* ParkSkyAppScoringTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		386FEDA1B227C77F4DC4226B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F8B0CC701BE3C6C2A707E41B /* ParkSky */;
+			targetProxy = 5DA58E73CF8FAEA4C2C50E7C /* PBXContainerItemProxy */;
+		};
+		7FBE26133BC574F482C05DCF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 948965A9189A7DCBC936657F /* ParkSkyWidget */;
+			targetProxy = ECEED97ADD2F134FAFF83221 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2AF44FDAE1CAD8D6750D89EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGNING_REQUIRED[sdk=iphonesimulator*]" = NO;
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		3B14A3FB01CAB0467C525E21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parksky.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ParkSky.app/ParkSky";
+			};
+			name = Release;
+		};
+		431615CE09866FDE6FB3447B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parksky.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ParkSky.app/ParkSky";
+			};
+			name = Debug;
+		};
+		436FD3114C5D122426B113F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGNING_REQUIRED[sdk=iphonesimulator*]" = NO;
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		7A300A9AB413B681ACC0D74D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"CODE_SIGNING_REQUIRED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_ENTITLEMENTS = ParkSkyWidget/ParkSkyWidget.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = ParkSkyWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parksky.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		88BA88C7273AFED6F766CF5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGNING_REQUIRED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_ENTITLEMENTS = ParkSky/ParkSky.entitlements;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = ParkSky/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parksky.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DCFFC723B80C5C49004E7864 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGNING_REQUIRED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_ENTITLEMENTS = ParkSky/ParkSky.entitlements;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = ParkSky/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parksky.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FF8B877C08FF05B83B8BB05A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"CODE_SIGNING_REQUIRED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_ENTITLEMENTS = ParkSkyWidget/ParkSkyWidget.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = ParkSkyWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parksky.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		061C2F8E0F0D1B7DD7177288 /* Build configuration list for PBXNativeTarget "ParkSky" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88BA88C7273AFED6F766CF5E /* Debug */,
+				DCFFC723B80C5C49004E7864 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		97D17E373EC492EE076F4CB8 /* Build configuration list for PBXNativeTarget "ParkSkyWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF8B877C08FF05B83B8BB05A /* Debug */,
+				7A300A9AB413B681ACC0D74D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D2BA0E3BC19DF7FF65362EB9 /* Build configuration list for PBXProject "ParkSky" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AF44FDAE1CAD8D6750D89EF /* Debug */,
+				436FD3114C5D122426B113F9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D8F9B0B7A435E967DF071EB9 /* Build configuration list for PBXNativeTarget "ParkSkyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				431615CE09866FDE6FB3447B /* Debug */,
+				3B14A3FB01CAB0467C525E21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		C65290D4D7E0FFB152DD6CF7 /* XCLocalSwiftPackageReference "../ParkSkyCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../ParkSkyCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		768B54CB0A92D288F293788F /* ParkSkyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C65290D4D7E0FFB152DD6CF7 /* XCLocalSwiftPackageReference "../ParkSkyCore" */;
+			productName = ParkSkyCore;
+		};
+		B3149F9C8B4673ED90E9F2C3 /* ParkSkyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C65290D4D7E0FFB152DD6CF7 /* XCLocalSwiftPackageReference "../ParkSkyCore" */;
+			productName = ParkSkyCore;
+		};
+		E3C6FD0E515EF85431F7B5C7 /* ParkSkyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C65290D4D7E0FFB152DD6CF7 /* XCLocalSwiftPackageReference "../ParkSkyCore" */;
+			productName = ParkSkyCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D432747D1162052014FC8881 /* Project object */;
+}
