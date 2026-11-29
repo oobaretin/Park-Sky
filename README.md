@@ -54,7 +54,7 @@ ios/
 cd ParkSkyCore && swift test
 
 # Full app tests (simulator)
-cd ios && xcodebuild test -scheme ParkSky -destination 'platform=iOS Simulator,name=iPhone 16'
+cd ios && xcodebuild test -scheme ParkSky -destination 'platform=iOS Simulator,name=BNW Dev'
 ```
 
 ## Core loop
